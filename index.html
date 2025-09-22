@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>BMI Calculator</h2>
+
+        <input type="number" id="weight" placeholder="Enter your weight (kg)">
+        <input type="number" id="height" placeholder="Enter your height (cm)">
+
+        <button onclick="calculateBMI()">Calculate BMI</button>
+        <button onclick="resetFields()">Reset</button>
+
+        <div id="result"></div>
+
+        <!-- category table -->
+        <h3>BMI Categories</h3>
+        <table class="bmi-table">
+            <tr>
+                <th>Category</th>
+                <th>BMI Range</th>
+            </tr>
+            <tr class="underweight">
+                <td>Underweight</td>
+                <td>&lt; 18.5</td>
+            </tr>
+            <tr class="normal">
+                <td>Normal weight</td>
+                <td>18.5 - 24.9</td>
+            </tr>
+            <tr class="overweight">
+                <td>Overweight</td>
+                <td>25 - 29.9</td>
+            </tr>
+            <tr class="obese">
+                <td>Obese</td>
+                <td>30 or greater</td>
+            </tr>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
